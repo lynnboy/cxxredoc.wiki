@@ -89,6 +89,10 @@ There are Three categories of tags:
  *  `special`
   * type: `emphasis`
   * content: text, which will be rendered specially within `code`
+ *  `shadowrow` - `|`
+  * Declare the row of comment is for multi-language shadowing.
+  * The line should contain only comment line
+  * content until end of line: should start with a lang-tag
  *  `list`
   * type: `ul`, `ol`
   * block content until `list:end`: `item`, block tags
@@ -124,6 +128,10 @@ There are Three categories of tags:
   * content: entity name or expression
  *  `var` - `$`
   * content: text as variable expression
+ *  `em`
+  * content: text phrase to be emphasised
+ *  `def`
+  * content: text phrase as defined, `index` for definition
 
 ### Summary of Brief Tags
 
@@ -131,6 +139,7 @@ There are Three categories of tags:
  *  `%` - `index`
  *  `!` - `sub`, for `index` related
  *  `|` - `alternate`, for `syntax` related
+ *  `|` - `shadowrow`, for `codeblock` comment
  *  `~` - `nonterminal`, for `syntax` related
  *  `~` - `grammar`, phrase
  *  `` ` `` - `code`, phrase
