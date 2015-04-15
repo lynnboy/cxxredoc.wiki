@@ -111,6 +111,14 @@ There are Three categories of tags:
   * content: phrase tags for descriptive type
  *  `nonterminal` - `~`, `terminal` - `` ` ``
   * type: `normal`, `opt`
+ *  `table`
+  * content: phrase as header, `columns`, `column`, `border`
+  * id: reference
+  * block content until `table:end`: `cell`, `group`
+ *  `columns`, `column`
+ *  `border`
+ *  `cell` - `|`
+ *  `group` - `-`
 
 ---
 
@@ -119,7 +127,7 @@ There are Three categories of tags:
  *  `ref` - `#`
   * id: the id of the referent `section`.
  *  `grammar` - `~`
-  * content: text of grammar nonterminal name.
+  * content: text of grammar non-terminal name.
  *  `cite`
   * content: phrase of document cite name.
  *  `quote` - `"`
@@ -129,9 +137,12 @@ There are Three categories of tags:
  *  `var` - `$`
   * content: text as variable expression
  *  `em`
-  * content: text phrase to be emphasised
+  * type: `text`, `gram`, `code`, `term`, `var`
+  * content: text phrase to be emphasized
  *  `def`
   * content: text phrase as defined, `index` for definition
+ *  `term` - `+`
+  * content: text phrase as term
 
 ### Summary of Brief Tags
 
@@ -140,6 +151,7 @@ There are Three categories of tags:
  *  `!` - `sub`, for `index` related
  *  `|` - `alternate`, for `syntax` related
  *  `|` - `shadowrow`, for `codeblock` comment
+ *  `|` - `cell`, for `table`
  *  `~` - `nonterminal`, for `syntax` related
  *  `~` - `grammar`, phrase
  *  `` ` `` - `code`, phrase
@@ -148,3 +160,5 @@ There are Three categories of tags:
  *  `=` - `eval`
  *  `$` - `var`
  *  `#` - `ref`
+ *  `+` - `term`
+ *  `-` - `group`
