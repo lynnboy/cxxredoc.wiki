@@ -143,6 +143,8 @@ There are Three categories of tags:
   * content: text phrase as defined, `index` for definition
  *  `term` - `+`
   * content: text phrase as term
+ *  `sup` - `^`
+ *  `sub` - `_`
 
 ### Summary of Brief Tags
 
@@ -162,3 +164,5 @@ There are Three categories of tags:
  *  `#` - `ref`
  *  `+` - `term`
  *  `-` - `group`
+ *  `^` - `sup`
+ *  `_` - `sub`
