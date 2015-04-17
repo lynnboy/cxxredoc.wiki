@@ -37,7 +37,6 @@ There are Three categories of tags:
 #### Language Tag
 
     [:lang-id]
-    [~:lang-id]
 
  *  `lang-id` is language code like `en`, `zh_CN`, etc.
 
@@ -62,6 +61,7 @@ There are Three categories of tags:
  *  `comment` - `/`
  *  `:lang-id`, `~:lang-id`
   * Automatically groups up with different `lang-id`.
+  * argument: `~` for continued sentence.
  *  `index` - `%`
   * type: `anchor`, `begin`, `end`
   * id: mandatory for ranged index
@@ -91,8 +91,8 @@ There are Three categories of tags:
   * content: text, which will be rendered specially within `code`
  *  `shadowrow` - `|`
   * Declare the row of comment is for multi-language shadowing.
-  * The line should contain only comment line
-  * content until end of line: should start with a lang-tag
+  * The line should contain only comment line.
+  * `|:lang` Behave as a `:lang` in every other means.
  *  `list`
   * type: `ul`, `ol`
   * block content until `list:end`: `item`, block tags
