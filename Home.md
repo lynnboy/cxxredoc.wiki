@@ -48,7 +48,7 @@ There are Three categories of tags:
 
 ## Tag List
 
----
+### Structure Tags
 
  *  `section`
   * type: `chapter`, `normal`, `def`
@@ -56,10 +56,10 @@ There are Three categories of tags:
   * id: mandatory, as xref name
  *  `include`
 
----
+### Anchor Tags
 
  *  `comment` - `/`
- *  `:lang-id`, `~:lang-id`
+ *  `:lang-id`
   * Automatically groups up with different `lang-id`.
   * argument: `~` for continued sentence.
  *  `index` - `%`
@@ -74,13 +74,18 @@ There are Three categories of tags:
  *  `sortas`
   * content: phrase
 
----
+### Block Tags
+
+#### Paragraph
 
  *  `para`
   * type: `normal`, `continue`, `item`, `altcount`
   * block content: phrase
   * `para` finishes automatically when a new block level starts
   * `continue` paragraphs are inserted when phrase content appear outside `para`
+
+#### Code Block
+
  *  `codeblock`
   * type: `sample`, `synopsis`, `declaration`, `end`
   * argument: syntax highlighting arguments
@@ -93,12 +98,18 @@ There are Three categories of tags:
   * Declare the row of comment is for multi-language shadowing.
   * The line should contain only comment line.
   * `|:lang` Behave as a `:lang` in every other means.
+
+#### Lists
+
  *  `list`
   * type: `ul`, `ol`
   * block content until `list:end`: `item`, block tags
  *  `footnote`
   * type: `altcount`
   * block content until `footnote:end`
+
+#### Grammar
+
  *  `syntax`
   * type: `grammar`, `explanation`
   * block content until `syntax:end`: `rule`, `nonterminal`, `terminal`
@@ -111,8 +122,12 @@ There are Three categories of tags:
   * content: phrase tags for descriptive type
  *  `nonterminal` - `~`, `terminal` - `` ` ``
   * type: `normal`, `opt`
+
+#### Table
+
  *  `table`
-  * content: phrase as header, `columns`, `column`, `border`
+  * type: `listing`, `grid`
+  * content: phrase as label text, `columns`, `column`, `border`
   * id: reference
   * block content until `table:end`: `cell`, `group`
  *  `columns`, `column`
@@ -120,7 +135,15 @@ There are Three categories of tags:
  *  `cell` - `|`
  *  `group` - `-`
 
----
+#### Figure
+
+ *  `figure`
+  * type: `graphviz`
+  * content: phrase as label text
+  * id: reference
+  * block content until `figure:end`: content parsed and translated by renderer.
+
+### Phrase Tags
 
  *  `enter`, `exit`
   * type: `example`, `note`
